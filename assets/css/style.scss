@@ -109,6 +109,44 @@ p { margin: 12px 0; }
 ul, ol { margin: 12px 0 20px; padding-left: 1.5em; }
 li { margin: 7px 0; padding-left: .25em; }
 
+.post img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 24px auto;
+  border-radius: 10px;
+}
+
+.post pre {
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.post pre code {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: inherit;
+  font-weight: 400;
+}
+
+.post figure { margin: 28px 0; }
+.post figcaption { color: var(--muted); text-align: center; font-size: 13px; }
+
+.article-meta {
+  margin: 0 0 32px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
 code {
   padding: 3px 9px;
   border: 1px solid #dbeafe;

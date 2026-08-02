@@ -125,3 +125,8 @@
 ---
 
 最后更新：2026 年 8 月
+
+## 探索更多
+
+- [文章归档](https://aymanajal.github.io/resume/articles/)：收录已发表文章及后续迁移到 GitHub 的 Markdown 文章。
+- [项目归档](https://aymanajal.github.io/resume/projects/)：展示自动化、AI 应用及其他个人项目。

@@ -4,33 +4,52 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{{ page.description | default: site.description }}">
+    <meta name="theme-color" content="#07111f">
     <title>{{ page.title | default: site.title }}</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   </head>
   <body>
     <header class="site-header">
       <nav class="nav-shell" aria-label="主导航">
-        <a class="brand" href="{{ '/' | relative_url }}">王依民</a>
+        <a class="brand" href="{{ '/' | relative_url }}"><span class="prompt">&gt;_</span> wangyimin.dev</a>
         <div class="nav-links">
-          <a href="{{ '/articles/' | relative_url }}">文章</a>
-          <a href="{{ '/projects/' | relative_url }}">项目</a>
           <a href="{{ '/resume/' | relative_url }}">简历</a>
-          <a href="mailto:wym15135582331@outlook.com">联系</a>
+          <a href="{{ '/projects/' | relative_url }}">项目</a>
+          <a href="{{ '/articles/' | relative_url }}">文章</a>
+          <a class="nav-cta" href="mailto:wym15135582331@outlook.com">联系我</a>
         </div>
       </nav>
     </header>
 
-    <main class="page-shell">
-      <article class="post">
+    <main class="site-shell">
+      <aside class="profile-card">
+        <div class="avatar" aria-hidden="true">WY</div>
+        <p class="eyebrow">PROFILE</p>
+        <h1>王依民</h1>
+        <p class="role">技术型实施顾问</p>
+        <p class="profile-summary">连接财务业务、企业系统与技术实现，专注 NCCloud、SQL 问题定位和流程自动化。</p>
+        <dl class="profile-meta">
+          <div><dt>LOCATION</dt><dd>北京</dd></div>
+          <div><dt>FOCUS</dt><dd>财务数字化</dd></div>
+          <div><dt>STATUS</dt><dd><span class="status-dot"></span> Open to work</dd></div>
+        </dl>
+        <div class="profile-actions">
+          <a class="button primary" href="{{ '/resume/' | relative_url }}">查看完整简历</a>
+          <a class="button secondary" href="mailto:wym15135582331@outlook.com">邮件联系</a>
+        </div>
+      </aside>
+
+      <article class="content-card{% if page.page_class %} {{ page.page_class }}{% endif %}">
         {{ content }}
       </article>
     </main>
 
     <footer class="site-footer">
-      <p>王依民 · 实施顾问 · 由 GitHub Pages 发布</p>
+      <span>© {{ 'now' | date: '%Y' }} 王依民</span>
+      <span class="footer-code">Built with Markdown · GitHub Pages</span>
     </footer>
   </body>
 </html>

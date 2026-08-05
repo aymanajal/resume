@@ -1,40 +1,48 @@
 ---
 layout: default
 title: 项目 | 王依民
-description: 王依民的自动化、AI 应用与个人项目
+description: 企业实施、自动化与 AI 应用项目
 permalink: /projects/
 ---
 
-# 项目
+<p class="eyebrow">SELECTED WORK</p>
 
-这里集中展示可以公开的自动化流程、AI 应用和内容项目。适合独立维护的代码项目会分别创建 GitHub 仓库，本页作为统一入口。
+# 代表项目
 
-<div class="archive-grid">
-  <article class="archive-card">
-    <span class="card-tag">n8n · 自动化</span>
-    <h3>开票申请打印文件批量推送</h3>
-    <p>读取 Excel 业务单据，匹配本地 PDF，完成 Base64 转码、JSON 报文组装和批量接口推送。</p>
-    <a href="{{ '/' | relative_url }}#n8n-自动化开票申请打印文件批量推送">查看项目介绍 →</a>
-  </article>
+这里记录能够公开说明的项目背景、职责、解决方法和结果。涉及客户数据、接口及内部配置的内容仅做脱敏概述。
 
-  <article class="archive-card">
-    <span class="card-tag">AI · 知识库</span>
-    <h3>智能客服机器人</h3>
-    <p>基于 chatgpt-on-wechat 搭建本地知识库问答机器人，实现微信群问题自动回复。</p>
-    <a href="https://ppt.sankki.com/s/gvmqgulg7w">查看效果展示 →</a>
-  </article>
+## 中国物流集团财务共享与一键合并报表项目
 
-  <article class="archive-card">
-    <span class="card-tag">内容创作</span>
-    <h3>YouTube 视频制作与运营</h3>
-    <p>管理学与资治通鉴主题视频的内容制作、剪辑与频道运营。</p>
-    <a href="https://www.youtube.com/playlist?list=PLWDB4efc1BVZRYKhT14cAoZLPARLGPenX">查看管理学系列 →</a>
-  </article>
-</div>
+`财务共享` `资金` `预算` `电子档案` `生产运维`
 
-## 项目发布原则
+参与大型集团财务信息化一体化项目实施及持续优化，负责多个核心模块的配置、测试和线上问题处理。
 
-- 每个完整代码项目使用独立仓库，包含说明文档、运行方法和效果截图。
-- 涉及客户系统、数据、接口地址或内部文档的内容先脱敏，再决定是否公开。
-- 无法公开源码的企业项目只展示背景、职责、方法和可量化成果。
+- 完成费用、共享、预算、电子档案及影像相关配置与模板设计。
+- 推动共享结算自动推送司库等流程验证和落地。
+- 定位 SQL、审批流和接口异常，并组织修复后的业务验证。
 
+## 国投集团财务信息一体化项目
+
+`NCCloud` `智能审核` `银企联` `UAT`
+
+参与业务调研、方案设计、系统配置、开发协同和上线支持。
+
+- 设计基于 SQL 的多字段智能审核判断逻辑。
+- 优化支付指令结果查询和状态更新过程，减少线下复核。
+- 完成测试、操作手册、培训和上线切换支持。
+
+## n8n 开票文件批量推送
+
+`n8n` `Excel` `PDF` `Base64` `API`
+
+针对发票 PDF 与业务数据匹配、组装和批量上传的重复工作，设计自动化处理链路。
+
+- 读取 Excel 单据并按文件名匹配本地 PDF。
+- 将文件转换为 Base64，组装符合接口要求的 JSON 报文。
+- 通过批次和等待节点控制调用节奏，提高推送过程稳定性。
+
+## 智能客服机器人
+
+`知识库` `AI` `微信`
+
+基于开源项目搭建本地知识库问答机器人，将群聊问题与知识库结合进行自动回复。[查看效果展示](https://ppt.sankki.com/s/gvmqgulg7w)。
